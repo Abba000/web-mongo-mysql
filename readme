@@ -1,0 +1,75 @@
+Proyecto Pokémon - Instrucciones de Instalación y Ejecución
+
+Este proyecto utiliza MySQL y MongoDB como bases de datos, y tiene un backend en Node.js y un frontend en React.
+
+1. Configuración del entorno
+
+Crea un archivo .env en la raíz del proyecto backend con la siguiente estructura:
+
+# Configuración de la base de datos MySQL
+DB_HOST=localhost
+DB_USER=tu_usuario
+DB_PASSWORD=tu_contraseña
+DB_NAME=pokemon_db
+DB_CONNECTION_LIMIT=10
+
+# MongoDB
+MONGO_URI=mongodb://127.0.0.1:27017/mongo_mysql
+
+# JWT
+JWT_SECRET=mi_super_secreto_jwt
+
+
+2. Carga de datos iniciales
+
+Los datos se encuentran en la carpeta data.
+
+MySQL
+
+Abre MySQL Workbench.
+
+Arrastra y ejecuta el archivo insertDataMysql.sql.
+
+Esto creará las tablas y poblará los datos iniciales.
+
+MongoDB
+
+Crea una base de datos llamada mongo_mysql.
+
+Crea una colección llamada users.
+
+Desde la terminal, navega a la carpeta backend y ejecuta:
+
+npm install
+node insertDataMongo.js
+
+
+Esto insertará los datos iniciales en MongoDB.
+
+
+3. Ejecución del proyecto
+Backend
+
+Navega a la carpeta backend y ejecuta:
+
+npm run dev
+
+Esto iniciará el servidor en modo desarrollo.
+
+Frontend
+
+Navega a la carpeta frontend y ejecuta:
+
+npm install
+npm run dev
+
+Esto iniciará la aplicación React.
+
+
+4. Notas adicionales
+
+Asegúrate de tener MySQL y MongoDB corriendo antes de ejecutar el proyecto.
+
+El backend corre por defecto en http://localhost:3000 y el frontend en http://localhost:5173.
+
+Cambia los puertos en .env si ya están en uso.

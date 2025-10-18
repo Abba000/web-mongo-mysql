@@ -1,0 +1,35 @@
+# Dependencias
+/backend/node_modules/
+/frontend/node_modules/
+
+# Archivos de entorno
+/backend/.env
+/frontend/.env
+
+# Logs
+/backend/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Build / compilaciones
+/backend/dist/
+/frontend/build/
+/frontend/dist/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Otros
+/backend/.cache/
+/frontend/.cache/
